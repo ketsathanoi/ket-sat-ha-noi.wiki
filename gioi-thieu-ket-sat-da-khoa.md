@@ -24,6 +24,8 @@ Xem thêm: [3 lý do bạn nên mua két sắt mini](https://ketsathanoi.quora.c
 Két sắt đa khóa nổi bật hiện nay như BEMC thì chỉ cần bạn lựa chọn được là công ty sẽ hỗ trợ sản xuất cho bạn.
 Các loại khóa két trong bộ két đa khóa đa phần do chính bạn lựa chọn chú không do chúng tôi quyết định
 
+![bên trong lòng két sắt văn phòng](http://ketsathanoi.com/public/source/ket-sat-van-phong/KS80DB-SES-VN/1370/KS80DB-Series-E-SILVER-VIETNAM(6).jpg)
+
 [mua két sắt ngân hàng ở đâu](https://storify.com/ketsathanoi/mua-ket-sat-ngan-hang-o-dau-tot)
 Nếu như bạn đang có nhu cầu sở hữu sản phẩm két sắt tốt và hiệu quả cao mà chưa biêt mua ở đâu?
 Hãy liên hệ ngay với chúng tôi để được tư vấn hoàn toàn miễn phí sản phẩm két sắt phù hợp nhất với gia đình bạn.
