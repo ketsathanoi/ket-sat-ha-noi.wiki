@@ -53,6 +53,8 @@ Bước 02: khi màn hình hiện chữ open thì bạn nhấn và dữ phím * 
 
 Bước 03: nhập mã mới đã định và bấm # để lưu lại.
 
+Tìm hiểu thêm: [https://medium.com/@ketsathanoi.ruby/ket-sat-khach-san-phu-hop-voi-gia-dinh-56f167b9514](két sắt khách sạn phù hợp với gia đình)
+
 Nếu như bạn đang có nhu cầu sở hữu sản phẩm két sắt tốt và hiệu quả cao mà chưa biết mua ở đâu?
 
 Hãy liên hệ ngay với chúng tôi để được tư vấn hoàn toàn miễn phí sản phẩm két sắt phù hợp nhất với gia đình bạn.
