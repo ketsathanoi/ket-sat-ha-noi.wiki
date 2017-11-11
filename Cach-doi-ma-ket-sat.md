@@ -24,7 +24,7 @@ Bước 03: Vặn chìa đổi mã xuống sang 900 (khi đó mã cũ đã đư�
 
 Sau đó bạn cần tiến hành tạo mã mới.
 
-Xem thêm: [Cách chọn mua ket sắt](https://storify.com/ketsathanoi/cach-chon-mua-ket-sat)
+Xem thêm: [Cách chọn mua két sắt](https://storify.com/ketsathanoi/cach-chon-mua-ket-sat)
 
 ![khóa cơ đổi mã](http://ketsathanoi.com/public/source/ket-sat-van-phong/KS160-BSC-TL/1370/KS160-Brown-Series-C-THAILAN(3).jpg)
 
