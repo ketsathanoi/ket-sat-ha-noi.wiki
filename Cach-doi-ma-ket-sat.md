@@ -53,3 +53,12 @@ Bước 02: khi màn hình hiện chữ open thì bạn nhấn và dữ phím * 
 
 Bước 03: nhập mã mới đã định và bấm # để lưu lại.
 
+Nếu như bạn đang có nhu cầu sở hữu sản phẩm két sắt tốt và hiệu quả cao mà chưa biết mua ở đâu?
+
+Hãy liên hệ ngay với chúng tôi để được tư vấn hoàn toàn miễn phí sản phẩm két sắt phù hợp nhất với gia đình bạn.
+
+### Showroom két sắt hà nội — tư vấn và bán két sắt tốt nhất.
+
+Hotline: 0982770404
+
+Website: [ketsathanoi.com](http://ketsathanoi.com)
