@@ -40,7 +40,7 @@ Bên ngoài được sơn bóng, bên trong được làm chống nhám.
 
 Thân két có chứa hèm chốt để đảm bảo cánh cửa không bị mở bằng các hình thức phá khóa.
 
-[Két sắt khách sạn](https://www.facebook.com/kethanoi/posts/587821581552512) với cánh cửa được làm bằng chất thép dày 3,5 ly. 
+[Két sắt khách sạn](https://www.linkedin.com/pulse/giai-phap-ket-sat-am-tuong-ket-sat-ha-noi-2/) với cánh cửa được làm bằng chất thép dày 3,5 ly. 
 
 Trên bề mặt cánh két có lắp bộ khóa điện tử cao cấp. Với bàn phím, núm vặn và chìa khóa khẩn cấp.
 
