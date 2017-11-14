@@ -1,5 +1,5 @@
 ## Két sắt khách sạn chuyên dụng
-Két sắt khách sạn là sản phẩm két chuyên dụng dùng trong những khách sạn cao cấp.
+[Két sắt](https://www.facebook.com/kethanoi/posts/583175065350497) khách sạn là sản phẩm két chuyên dụng dùng trong những khách sạn cao cấp.
 
 Loại két này thường được sử dụng với bộ khóa điện tử. Với mục đích thuận tiện hơn cho khách hàng khi sử dụng và tăng tính năng bảo mật của két.
 
@@ -40,7 +40,7 @@ Bên ngoài được sơn bóng, bên trong được làm chống nhám.
 
 Thân két có chứa hèm chốt để đảm bảo cánh cửa không bị mở bằng các hình thức phá khóa.
 
-Két khách sạn với cánh cửa được làm bằng chất thép dày 3,5 ly. 
+[Két sắt khách sạn](https://www.facebook.com/kethanoi/posts/587821581552512) với cánh cửa được làm bằng chất thép dày 3,5 ly. 
 
 Trên bề mặt cánh két có lắp bộ khóa điện tử cao cấp. Với bàn phím, núm vặn và chìa khóa khẩn cấp.
 
@@ -71,10 +71,10 @@ TOàn bộ các thông tin về chỉ số được niêm yết rõ ràng. Đây
 
 Hãy chọn ngay cho mình một chiếc két sắt khách sạn phù hợp tại ketsathanoi.com hoặc liên hệ với chúng tôi qua số điện thoại: 0982770404 để được tư vấn hoàn toàn miễn phí
 
-Két sắt hà nội – Showroom két sắt cao cấp tại hà nội
+Két sắt hà nội – [showroom két sắt hà nội](http://ketsathanoi.com)
 
 Hotline: 0982770404 
 
-Website: http://ketsathanoi.com
+Website: ketsathanoi.com
 
 Facebook: fb.com/kethanoi
