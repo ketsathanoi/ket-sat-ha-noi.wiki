@@ -6,6 +6,9 @@ Hiện nay trên thị trường có rất nhiều các loại két khác nhau v
 
 Có Những dòng két sắt cao cấp với giá cả đắt và có những loại với giá trung bình và rẻ. Vậy những loại két sắt giá rẻ có tốt không? Có đảm bảo an toàn chất lượng và có nên sử dụng hay không?
 
+* [Két sắt mini giá rẻ](https://bitbucket.org/ketsathanoi/ket-sat-ha-noi/wiki/ket-sat-mini-gia-re)
+* [két sắt giá bao nhiêu](http://ketsathanoi.weebly.com/blog/ket-sat-gia-bao-nhieu)
+
 Những dòng két sắt dưới 1 triệu có thực sự tốt. Có nên sử dụng.
 
 Với đặc điểm của két sắt thì hầu hết thân két được làm bằng chất liệu thép đúc đặc. Được sản xuất theo công nghệ đúc nguyên khối (KS). 
