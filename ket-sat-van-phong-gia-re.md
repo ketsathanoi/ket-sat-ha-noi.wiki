@@ -44,3 +44,7 @@ Các loại két sắt tầm trung được các doanh nghiệp và công ty l�
 Liên hệ ngay với showroom két sắt hà nội để được tư vấn và giải đáp các thắc mắc. 
 
 Hotline: 0982770404
+
+website: [ketsathanoi.com ](https://ketsathanoi.com)
+
+Fanpage: [két mini giá rẻ](https://www.facebook.com/kethanoi/)
