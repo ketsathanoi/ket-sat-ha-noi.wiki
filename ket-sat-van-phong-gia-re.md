@@ -6,10 +6,16 @@ Két văn phòng được trang bị hệ thống mã khóa an toàn tương đ�
 
 Vỡi các hệ thống khóa như, vân tay, khóa đổi mã, khóa cơ, điện tử. Các loại két văn phòng phổ biến như dòng két văn phòng chống cháy.
 
+>> Chọn mua sản phẩm két sắt văn phòng [tại đây](https://ketsathanoi.com/san-pham/ket-sat-ket-bac-van-phong)
+
 Tùy theo chất liệu két, độ an toàn cũng như hệ thống khóa mà két sắt văn phòng có giá thành tương đối khác nhau.
 Với những loại két văn phòng có dung tích sử dụng nhỏ thì giá thành tương đối rẻ. 
 
 Tuy nhiên với các loại két có dung tích sử dụng lớn và được trang bị các bộ khóa an toàn công nghệ cao thì thường sẽ có giá thành cao hơn. 
+
+* [két sắt vân tay giá rẻ](https://bitbucket.org/ketsathanoi/ket-sat-ha-noi/wiki/ket-sat-van-tay-gia-re)
+* [két sắt chống cháy giá rẻ](https://www.linkedin.com/pulse/ket-sat-chong-chay-gia-re-ket-sat-ha-noi/)
+* [két sắt gia đình loại nào tốt](https://www.facebook.com/kethanoi/posts/594489727552364)
 
 ![két sắt văn phòng giá rẻ](https://ketsathanoi.com/public/source/ket-sat-van-phong/KS80N-BSE-VN/1370/KS80N-Brown-Series-E-Vietnam(1).jpg)
 
